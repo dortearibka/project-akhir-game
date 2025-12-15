@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0364518d30908744293d753b7d6a1e97
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - posisiTembak: {instanceID: 0}
+  - prefabPeluru: {instanceID: 0}
+  - sumberSuara: {instanceID: 0}
+  - suaraTembak: {fileID: 8300000, guid: e01850b473c052442b24cf7cce0eec75, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
